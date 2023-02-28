@@ -11,7 +11,17 @@ This page is a guide on how any NIST staff member working on OSCAL can add a pub
 
 ### Configure the OSCAL Events Calendar
 
-1. Open Outlook on your NIST macOS or Windows laptop.
+- Open Outlook on your NIST macOS or Windows laptop.
+
+<img height="400" width="400" src="https://user-images.githubusercontent.com/94922603/221880593-3f126da1-3e5a-43ef-b4f8-b1cb90727a49.png" />
+
+- Click the My Calendars group, select the Add Calendar sub-menu, and select the From Address Book option.
+
+<img height="400" width="400" src="https://user-images.githubusercontent.com/94922603/221882677-531a34cb-78d6-4420-917d-6ef781eea674.png" />
+
+- Type oscalevt in the search, click the Enter key on your keyboard to search for this shared calendar, and click the OK button to add it.
+
+<img height="400" width="400" src="https://user-images.githubusercontent.com/94922603/221882834-78712d56-be37-41a8-be26-e4c68538704d.png" />
 
 ### Create an event
 
