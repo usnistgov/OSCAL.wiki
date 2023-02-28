@@ -19,7 +19,7 @@ This page is a guide on how any NIST staff member working on OSCAL can add a pub
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221882677-531a34cb-78d6-4420-917d-6ef781eea674.png" />
 
-- Type `oscalevt` in the search, select the *All Columns* radio button to query all fields, and click the Enter key on your keyboard to search for this shared calendar, and click the OK button to add it.
+- Type `oscalevt` in the search, **select the All Columns radio button** to query all fields, and click the Enter key on your keyboard to search for this shared calendar, and click the OK button to add it.
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221882834-78712d56-be37-41a8-be26-e4c68538704d.png" />
 
