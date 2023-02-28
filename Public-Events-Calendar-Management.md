@@ -2,12 +2,12 @@
 
 This page is a guide on how any NIST staff member working on OSCAL can add a public event to our calendar.
 
-## Instructions
-
-### Requirements
+## Requirements
 
 - You must be a member of the oscal-team@nist.gov alias. If you are not, please reach out to project managers.
 - You must have the current Outlook client installed in your NIST macOS or Windows computer and configured for your account. (**NOTE:** The Outlook Web Access (OWA) client will automatically add a Microsoft Teams invite and this is undesired in almost all cases for our public events. Do not use it.)
+
+## Instructions
 
 ### Configure the OSCAL Events Calendar
 
