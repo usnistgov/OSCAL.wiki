@@ -11,7 +11,7 @@ This page is a guide on how any NIST staff member working on OSCAL can add a pub
 
 ### Configure the OSCAL Events Calendar
 
-- Open Outlook on your NIST macOS or Windows laptop.
+- Open Outlook on your NIST macOS or Windows computer.
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221880593-3f126da1-3e5a-43ef-b4f8-b1cb90727a49.png" />
 
@@ -19,7 +19,7 @@ This page is a guide on how any NIST staff member working on OSCAL can add a pub
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221882677-531a34cb-78d6-4420-917d-6ef781eea674.png" />
 
-- Type oscalevt in the search, click the Enter key on your keyboard to search for this shared calendar, and click the OK button to add it.
+- Type `oscalevt` in the search, select the *All Columns* radio button to query all fields, and click the Enter key on your keyboard to search for this shared calendar, and click the OK button to add it.
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221882834-78712d56-be37-41a8-be26-e4c68538704d.png" />
 
@@ -47,7 +47,7 @@ This page is a guide on how any NIST staff member working on OSCAL can add a pub
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221885186-84351dc7-686f-4b7e-8699-1787339eb0fc.png" />
 
-- Most importantly, click Don't Host Online to remove the auto-generated Teams meeting. You will observe the body of the invite message, there is no Teams meeting information anymore. Confirm this before proceeding.
+- Most importantly, **click Don't Host Online to remove the auto-generated Teams meeting**. You will observe the body of the invite message, there is no Teams meeting information anymore. Confirm this before proceeding.
 
 <img height="768" width="1024" src="https://user-images.githubusercontent.com/94922603/221885431-39adfccc-7aee-475a-b5d3-edfdf8358db3.png" />
 
