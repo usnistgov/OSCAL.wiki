@@ -25,5 +25,3 @@ Apply the following query against the target document(s) (for this example any M
    | define-field[@name='with-id']
  )
 ```
-
-**NOTE:** This information exists for the benefit of NIST staff. Although the community may reference or inquire about content, this material is not explicitly intended for community support. The community may create issues to report bugs or request enhancements related to this documentation, but there is no support guarantees for this material. All issues will be considered on a case by case basis.
