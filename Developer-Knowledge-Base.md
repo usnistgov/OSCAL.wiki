@@ -36,4 +36,4 @@ Here is a sneakier way to do something similar:
 
 Mathematically, this path returns a superset of the nodes returned by the first path given, although in a particular metaschema they are likely to be the same.
 
-This takes advantage of a feature of general comparison operators in XPath (`=`, `<`, `>`, `<=`, `>=`) namely that they support comparing sequences, i.e. many values on either side of the operand, hence `.=('a','b','c')`.
+This takes advantage of a feature of [general comparison operators](https://www.w3.org/TR/xpath-31/#id-general-comparisons) in XPath (`=`, `<`, `>`, `<=`, `>=`) namely that they support comparing sequences, i.e. many values on either side of the operand, hence `.=('a','b','c')`.
