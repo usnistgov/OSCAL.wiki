@@ -25,3 +25,15 @@ Apply the following query against the target document(s) (for this example any M
    | define-field[@name='with-id']
  )
 ```
+
+Here is a sneakier way to do something similar:
+
+```
+//@name[.=('pattern','matching','with-id')]/parent::*
+```
+
+`parent::*` can also be shortened to `..` for those who prefer.
+
+Mathematically, this path returns a superset of the nodes returned by the first path given, although in a particular metaschema they are likely to be the same.
+
+This takes advantage of a feature of general comparison operators in XPath (`=`, `<`, `>`, `<=`, `>=`) namely that they support comparing sequences, i.e. many values on either side of the operand, hence `.=('a','b','c')`.
