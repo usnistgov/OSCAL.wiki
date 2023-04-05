@@ -30,7 +30,9 @@ OSCAL_DIR="${SCRIPT_DIR}/../../../.." # Edit this to resolve to the OSCAL root f
 POM_FILE="${OSCAL_DIR}/build/pom.xml"
 # Grab any additional files relative to the root OSCAL directory (like stylesheets)
 
-MAIN_CLASS="net.sf.saxon.Transform" #edit this to target your application's main class
+MAIN_CLASS="net.sf.saxon.Transform" #edit this to target your application's main class. below are a few examples:
+# XML Calabash: "com.xmlcalabash.drivers.Main"
+# Saxon: "net.sf.saxon.Transform"
 
 # Perform any argument processing here, such as preselecting stylesheets in Saxon, etc.
 ARGS=$@
