@@ -1,6 +1,6 @@
 # Purpose
 
-This page is for NIST OSCAL Team members to know how they perform quality checks on releases [as they with our branch, version, and release guidance](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md). This page documents for staff how to quality check a release from the appropriate release branch before it is merged and tagged as ready.
+This page is for NIST OSCAL Team members to know how they perform quality checks on releases [as we follow our branch, version, and release guidance](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md). This page documents for staff how to quality check a release from the appropriate release branch before it is merged and tagged as ready.
 
 ## Hotfix Branches
 
@@ -14,7 +14,7 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
   - [ ] Generate reference docs for different model versions and this latest version (pretend it is in `main`, or the diff will be misleading): ` ./build/ci-cd/generate-model-documentation.sh -b main -v`
   - [ ] Generate updated documentation for profile resolution specification (only if relevant to PR, if not skip, details below): `./build/ci-cd/generate-specification-documentation.sh -v`
   - [ ] Generate updated content converters: `./build/ci-cd/generate-content-converters.sh -v`
-- [ ] Review the diff by examining it locally or creating a derived branch (`git checkout $(git branch --show-current)-artifacts`), `git push origin that branch side-by-side with this PR branch and review the diff in GitHub.
+- [ ] Review the diff by examining it locally or creating a derived branch (`git checkout $(git branch --show-current)-artifacts && git push origin` that branch side-by-side with this PR branch and review the diff in GitHub. (Example release PR to merge [usnistgov/OSCAL#1736](https://github.com/usnistgov/OSCAL/pull/1736) and throwaway branch to reviewing resulting auto-generated content before merge and drop once completed [usnistgov/OSCAL#1737](https://github.com/usnistgov/OSCAL/pull/1737))
 - [ ] Update the OSCAL submodule in oscal-content by creating a branch from `main`, open a PR targeting the `main` branch and review CI/CD tests as a final integration test.
 
 ## Important Notes
