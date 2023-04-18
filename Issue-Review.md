@@ -10,7 +10,7 @@ For an issue, the specific requirements for the issue should be the acceptance c
 
 ### Is the checklist list complete?
 
-The checklist on a feature request or bug report is to quickly identify the longer form considerations here are met. Completed items should be check by clicking the box or editing the checklist from `[ ]` to `[x]`. For items that are not relevant, the items should be crossed out like so `~crossed out~` and not left-as is. This notation indicates the issue driver or others are aware of the requirement, but know it is not applicable. this reduces ambiguity.
+The checklist on a feature request or bug report is to quickly identify the longer form considerations here are met. Completed items should be checked by clicking the box or editing the checklist from `[ ]` to `[x]`. For items that are not applicable or relevant, the items should be crossed out like so `~crossed out~` and not left-as is. This notation indicates the issue driver or others are aware of the requirement, but know it is not applicable. Actively managing issue checklists reduces ambiguity.
 
 ## General Website Change Guidance
 
