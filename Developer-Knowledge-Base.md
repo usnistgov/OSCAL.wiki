@@ -35,7 +35,9 @@ MAIN_CLASS="net.sf.saxon.Transform" #edit this to target your application's main
 # Saxon: "net.sf.saxon.Transform"
 
 # Perform any argument processing here, such as preselecting stylesheets in Saxon, etc.
-ARGS=$@
+# Note here "${*// /\\ }" is a shell expansion that escapes spaces within arguments.
+# For more information, see https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html
+ARGS=${*// /\\ }
 
 mvn \
     -f "$POM_FILE" \
