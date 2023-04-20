@@ -15,7 +15,11 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 - XSpec Framework
 - XSpec Helper Viewer
 
-### 
+### Scenario Transformation Setup
+
+This is an opinionated view, but Oxygen has a variety of configuration options for setting up [a scenario for applying one or more XSLT transformations against a source document](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/xslt-transformation.html), [a scenario for executing a XProc pipeline](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/xproc-transformation-scenario.html), and [many more](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/defining-new-transformation-scenario.html).
+
+Below is how some of us use [Editor Variables](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/editor-variables.html) and other configuration elements. As a rule, some of us will use a variable for the source document and hard-code the path to the transform or XProc pipeline when running the scenarios interactively.
 
 # Code
 
