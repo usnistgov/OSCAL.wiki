@@ -4,6 +4,19 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 
 ## OxygenXML
 
+### Useful Plugins
+
+- Java Classes Generator
+- JSON Schema Documentation Generator
+- OpenAPI Tester
+- Oxygen Emmet Plugin
+- Oxygen Emmet Plugin
+- XSD to JSON Schema converter
+- XSpec Framework
+- XSpec Helper Viewer
+
+### 
+
 # Code
 
 ## Java-based Tooling
