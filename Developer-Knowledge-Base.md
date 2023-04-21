@@ -13,9 +13,9 @@ Currently developers can choose to build the image themselves, or use the privat
 
 ### Obtaining the image from the registry
 
-If you are a OSCAL team meber that does not have an account with Docker Hub that has access to the [csd773](https://hub.docker.com/orgs/csd773) organization, ask on the team gitter for instructions.
+If you are a OSCAL team member that does not have an account with Docker Hub that has access to the [csd773](https://hub.docker.com/orgs/csd773) organization, ask on the team Gitter for instructions.
 
-Otherwise, logging in simple.
+Otherwise, logging in is simple.
 
 #### Using Docker desktop
 
