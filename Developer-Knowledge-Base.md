@@ -7,6 +7,10 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 - [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230421.mp4?csf=1&web=1&e=XgiRwY)
 - [example code repo](https://github.com/aj-stein-nist/learn-github-actions/)
 
+## 20230602 - VS Code, DevContainers, and interactive presentation tools
+
+- [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230602.mp4?csf=1&web=1&e=FynRio)
+
 # Software
 
 ## Docker
