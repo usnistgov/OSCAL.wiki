@@ -13,6 +13,40 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 
 # OSCAL Tips and Tricks
 
+## Submodule Management
+
+### Updating the Metaschema submodule in a PR
+
+### Switching to a fork sub-module for a draft PR
+
+1. Open the OSCAL repository on your workstation.
+1. Checkout your new branch from the target branch (`develop` or `main`):
+
+```sh
+$ git remote -v # confirm origin is usnistgov/OSCAL
+me      git@github.com:youruser/OSCAL.git (fetch)
+me      git@github.com:youruser/OSCAL.git (push)
+origin  git@github.com:usnistgov/OSCAL.git (fetch)
+origin  git@github.com:usnistgov/OSCAL.git (push)
+$ git fetch --all
+$ git checkout --track origin/develop
+$ git checkout -b new-pr-to-develop # create PR branch
+$ git push me HEAD # push to your fork
+$ git submodule update --init --recursive
+$ cd build/metaschema/
+$ git fetch --all
+$ git remote -v # confirm origin is usnistgov/metaschema
+me      git@github.com:youruser/metaschema.git (fetch)
+me      git@github.com:youruser/metaschema.git (push)
+origin  git@github.com:usnistgov/metaschema.git (fetch)
+origin  git@github.com:usnistgov/metaschema.git (push)
+$ git checkout --track me/metaschema-fork-updated
+$ cd ..
+$ git submodule set-url build/metaschema git@github.com:youruser/metaschema.git
+$ git add .gitmodules build/metaschema
+$ git commit -m "[WIP] Test metaschema sub-module change to test tooling to fix model issue."
+```
+
 ## Model Documentation Pipeline Hacking
 
 ### How to setup GitHub Repository
