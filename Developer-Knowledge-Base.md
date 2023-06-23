@@ -216,6 +216,8 @@ Users that have [logged in to the Docker registry](#Obtaining-the-image-from-the
 - XSpec Framework
 - XSpec Helper Viewer
 
+###### Note: Plugins in Oxygen can be installed [automatically](https://www.oxygenxml.com/doc/versions/25.1/ug-editor/topics/howto-install-plugins.html#howto-install-plugins__automatic) or [manually](https://www.oxygenxml.com/doc/versions/25.1/ug-editor/topics/howto-install-plugins.html#howto-install-plugins__manual)
+
 ### Scenario Transformation Setup
 
 This is an opinionated view, but Oxygen has a variety of configuration options for setting up [a scenario for applying one or more XSLT transformations against a source document](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/xslt-transformation.html), [a scenario for executing a XProc pipeline](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/xproc-transformation-scenario.html), and [many more](https://www.oxygenxml.com/doc/versions/24.1/ug-editor/topics/defining-new-transformation-scenario.html).
