@@ -7,6 +7,7 @@ This page is for NIST OSCAL Team members to know how they perform quality checks
 You will apply one or more PRs targeting the `release-X.Y` branch so that you can add a bug fix, so for `v1.0.9` you would use this method to fix a bug with high priority and not merge any new functionality by targeting `release-1.0`. At the end you would have `release-1.0` branch be updated and tagged for `v1.0.10` release.
 
 - [ ] Create PR(s) and with a target branch of `release-X.Y`, **not `main`**: `git clone git@github.com:usnistgov/OSCAL.git -b pr-branch-for-release ./your/choice/of/path/to/branch-for-release && pushd !$`.
+- [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
 - [ ] Set up the branch on your workstation locally and set up the development containers: `pushd build && docker compose up -d && docker compose exec cli /bin/bash`.
 - [ ] Simulate the build and testing process locally for quality control:
   - [ ] Validate source code definitions of OSCAL models against their schemas: `./build/ci-cd/validate-metaschema.sh -v`.
