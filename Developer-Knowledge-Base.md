@@ -13,6 +13,47 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 
 # OSCAL Tips and Tricks
 
+## Pull Request Branch Management
+
+If you are asked to make a pull request for an issue, you need to create a branch based off your target branch. Before [you make a feature branch](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md) you likely need to make a rough sketch branch. The target may be the usnistgov/OSCAL `develop` branch, a `feature-` prefix branch, or `main` branch. You can approach this from 1 or 2 methods.
+
+1. Traditional Command Line Method with `git`
+1. GitHub Web Interface Method
+
+### Traditional Command Line Method with `git`
+
+You need to first ensure you have selected the correct target branch for the PR. In this case, in the example below, I will assume `develop`, not `main`.
+
+```sh
+$ git clone git@github.com:usnistgov/OSCAL.git
+$ pushd OSCAL
+$ git remote -v # Ensure below origin has usnistgov in the URL, if not use the correct remote alias if not origin
+origin  git@github.com:usnistgov/OSCAL.git (fetch)
+origin  git@github.com:usnistgov/OSCAL.git (push)
+$ git checkout --track origin/develop # first time
+$ # or if you see an error that branch develop already exists
+$ git checkout develop # after first time
+$ git fetch --all # ensure if you have done the above days or weeks again
+$ git reset --hard origin/develop # IMPORTANT: you will delete uncommitted work on your local develop, but you should not use this or main anyway
+$ git checkout -b name-for-new-pr-branch-targeting-develop
+$ git push origin HEAD # or the appropriate remote alias
+```
+
+### GitHub Web Interface Method
+
+You need to first ensure you have selected the correct target branch for the PR. In this case, in the example below, I will assume `develop`, not `main`.
+
+1. Open the relevant issue
+2. Open the [create branch from issue menu](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-a-branch-for-an-issue) on the lower right-hand side of the issue.
+
+![image](https://github.com/usnistgov/OSCAL/assets/94922603/dc39dc46-ec94-4fa2-b316-f860c9f9228b)
+
+3. Click the change branch source menu and choose the target `develop` branch and click the Create Branch button.
+
+![image](https://github.com/usnistgov/OSCAL/assets/94922603/4f29e1c9-84e8-43b7-9d6f-1a41ae7c2b61)
+
+4. Follow clone instructions accordingly.
+
 ## Submodule Management
 
 ### Updating the Metaschema submodule in a PR
