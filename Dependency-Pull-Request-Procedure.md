@@ -21,3 +21,11 @@ GitHub allows Dependabot configuration in two places: [in the repo's settings in
 - For hugo, Javascript (Node-based), usnistgov/hugo-uswds, and website-related dependencies for repositories with website-related content, ensure the website generate and publication workflows pass.
 - For Saxon and Java-based dependencies for Java and XSLT-based tooling for schema generation, ensure the Metaschema artifact and/or model documentation generation workflows work as intended.
 6. Finally, if you have review the PR and found no potential risks and all GitHub Actions workflows pass, you can approve the PR and merge it into the target branch.
+
+# Appendix
+
+## Some Depandabot PRs Ignore Changing Target Branch
+
+As is July 2023, changing the target branch in the web interface for Dependabot PRs for updates before and after requesting a rebase for high-impact security fixes, as summarized in the comments of [issue dependabot/dependabot-core#2146](https://github.com/dependabot/dependabot-core/issues/2146), is ignored. It will always target `main` or the default `main`ish branch.
+
+The current solution is to rebase locally and forcefully rewrite the PR or have the developer create their own PRs without automation, link to the opened PR for historical tracking and close the Dependabot-generated PR. See [usnistgov/OSCAL#1670](https://github.com/usnistgov/OSCAL/pull/1670) as an example.
