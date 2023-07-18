@@ -8,6 +8,7 @@ The link checking is triggered by a cronjob scheduled GitHub Action workflow. [A
 
 # Checklist
 1. Search the usnistgov/OSCAL repo for open issues with the title "Scheduled Check of Markdown Documents..."
+1. For one or more of issues from step 1 you choose, [assign yourself as the developer reviewing it](https://docs.github.com/en/issues/tracking-your-work-with-issues/assigning-issues-and-pull-requests-to-other-github-users). During your review and after it is closed, it lets team members know to reach out to the assigned developer if they have question about implications as it is being worked or historically to understand past work.
 1. Check the [github-action comment like so](https://github.com/usnistgov/OSCAL/issues/1800#issue-1735732601) for the results: 
     * links with a ✓ indicates that no issue was found,
     * links with a ✖ indicates an error occurred,
