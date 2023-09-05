@@ -6,30 +6,54 @@ This page is for NIST OSCAL Team members to know how they perform quality checks
 
 You will apply one or more PRs targeting the `release-X.Y` branch so that you can add a bug fix, so for `v1.0.9` you would use this method to fix a bug with high priority and not merge any new functionality by targeting `release-1.0`. At the end you would have `release-1.0` branch be updated and tagged for `v1.0.10` release.
 
-- [ ] Create PR(s) and with a target branch of `release-X.Y`, **not `main`**: `git clone git@github.com:usnistgov/OSCAL.git -b pr-branch-for-release ./your/choice/of/path/to/branch-for-release && pushd !$`.
-- [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
-- [ ] Set up the branch on your workstation locally and set up the development containers: `pushd build && docker compose up -d && docker compose exec cli /bin/bash`.
-- [ ] Simulate the build and testing process locally for quality control:
-  - [ ] Validate source code definitions of OSCAL models against their schemas: `./build/ci-cd/validate-metaschema.sh -v`.
-  - [ ] Generate schemas: `./build/ci-cd/generate-schema.sh -v`
-  - [ ] Generate reference docs for different model versions and this latest version (pretend it is in `main`, or the diff will be misleading): ` ./build/ci-cd/generate-model-documentation.sh -b main -v`
-  - [ ] Generate updated documentation for profile resolution specification (only if relevant to PR, if not skip, details below): `./build/ci-cd/generate-specification-documentation.sh -v`
-  - [ ] Generate updated content converters: `./build/ci-cd/generate-content-converters.sh -v`
-- [ ] Review the diff by examining it locally or creating a derived branch (`git checkout $(git branch --show-current)-artifacts && git push origin` that branch side-by-side with this PR branch and review the diff in GitHub. (Example release PR to merge [usnistgov/OSCAL#1736](https://github.com/usnistgov/OSCAL/pull/1736) and throwaway branch to reviewing resulting auto-generated content before merge and drop once completed [usnistgov/OSCAL#1737](https://github.com/usnistgov/OSCAL/pull/1737))
-- [ ] Update the OSCAL submodule in oscal-content by creating a branch from `main`, open a PR targeting the `main` branch and review CI/CD tests as a final integration test.
+- [ ] Before you start:
+    - [ ] Clone the repository OR fetch the repository with `git fetch origin --all`.
+- [ ] Build the artifacts from the current release:
+    - [ ] Check out the current release tag:
+
+        ```sh
+        $ git checkout release-X.Y
+        ```
+
+    - [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
+    - [ ] Build the artifacts to a temporary directory:
+
+        ```sh
+        $ cd build # Make your way to the OSCAL build/ dir
+        $ make clean GENERATED_DIR=generated_old_release # Ensure all old release artifacts have been deleted
+        $ make all GENERATED_DIR=generated_old_release   # Generate all artifacts to an ignored directory
+        ```
+
+- [ ] Build the artifacts for the upcoming release and compare to the previous release:
+    - [ ] Check out `develop`
+
+        ```sh
+        $ git checkout develop
+        ```
+
+    - [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
+    - [ ] Build the artifacts to a temporary directory
+
+        ```sh
+        $ cd build # Make your way to the OSCAL build/ dir
+        $ make clean GENERATED_DIR=generated_new_release # Ensure all old release artifacts have been deleted
+        $ make all GENERATED_DIR=generated_new_release   # Generate all artifacts to an ignored directory
+        ```
+    - [ ] Diff the artifacts in `generated_old_release` and `generated_new_release`
+        * The [Compare Folders Extension for VSCode](https://marketplace.visualstudio.com/items?itemName=moshfeu.compare-folders) can be used to compare the contents of two directories.
+        * The `diff` tool (part of [GNU DiffUtils](https://www.gnu.org/software/diffutils/)) can compare the directories as well as individual files. [Consult the documentation for details](https://www.gnu.org/software/diffutils/manual/diffutils.html).
+
+- [ ] Finalize the release, PRing `develop` into the current release branch:
+    - [ ] Create PR(s) and with a target branch of `release-X.Y`, **not `main`**
+    - [ ] Direct team members to review the PR, following the above steps to diff the artifacts.
+- [ ] Post release (AFTER PR HAS BEEN MERGED)
+    - [ ] Someone in the [OSCAL Admin Team](https://github.com/orgs/usnistgov/teams/itl-oscal-admins) should follow post-release guidance for updating the `main` branch: https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md#releasing-a-patch-revision
+    - [ ] (If applicable) Follow the documentation on [`OSCAL-Pages/CONTRIBUTING.md`](https://github.com/usnistgov/OSCAL-Pages/blob/main/CONTRIBUTING.md) to perform a release of OSCAL Pages.
+    - [ ] (Always) Trigger OSCAL Reference automation to rebuild the model documentation.
 
 ## What do I look for in a quality check (QC)?
 
 To be clear up front: there will be no exhaustive, detailed guidance on how to definitively spot a quality control issue when performing this final review. As you increase your experience with the codebase, the CI/CD automation, and their relationship in the release process, you will get a better sense for what is a potentially low-risk change and what is a potentially high-risk change. This section provides a high level overview.
-
-### What specifically am I checking?
-
-1. Any changes to the Metaschema modules with model definitions for OSCAL models (`./src/metaschema`)
-1. Any changes to the generated schema output (in `./json/schema` and `./xml/schema`)
-1. Any changes to the generated documentation for the models (in `./docs/content/reference`)
-1. Any changes to the content converters (in `./json/convert` and `./xml/convert`)
-
-For a release, there may be changes to Markdown documentation (anywhere in repo) or website page content (anything in `./docs/content`, but not what is in `./docs/content/reference`; only the other directories in this context), but those changes are *most often* not important to a release. Those changes will, outside of the release creation process summarized here, be promoted to `main` and added to the `nist-pages` branch to be published to pages.nist.gov. They are part of the changes but not formally part of the release branch, its tagged commit, or the release bundle archives generated from the the important artifacts itemized above.
 
 ### What changes are often important?
 
