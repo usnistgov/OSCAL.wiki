@@ -7,7 +7,7 @@ This page is for NIST OSCAL Team members to know how they perform quality checks
 You will apply one or more PRs targeting the `release-X.Y` branch so that you can add a bug fix, so for `v1.0.9` you would use this method to fix a bug with high priority and not merge any new functionality by targeting `release-1.0`. At the end you would have `release-1.0` branch be updated and tagged for `v1.0.10` release.
 
 - [ ] Before you start:
-    - [ ] Clone the repository OR fetch the repository with `git fetch origin --all`.
+    - [ ] Clone the repository OR fetch the repository with `git fetch --all`.
 - [ ] Build the artifacts from the current release:
     - [ ] Check out the current release tag:
 
