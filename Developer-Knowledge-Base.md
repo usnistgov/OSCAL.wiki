@@ -92,63 +92,6 @@ $ git submodule set-url build/metaschema git@github.com:youruser/metaschema.git
 $ git add .gitmodules build/metaschema
 $ git commit -m "[WIP] Test metaschema sub-module change to test tooling to fix model issue."
 ```
-
-## Model Documentation Pipeline Hacking
-
-### How to setup GitHub Repository
-
-1. Make sure that submodules are initialized 
-    ```
-    git submodule update --init --recursive
-    ```
-2. (Optional) Update submodules recursively
-    ```
-    git pull --recurse-submodules
-    ```
-
-### How to run the pipeline
-
-1. `cd` into the `build/` directory
-    ```
-    cd ./build
-    ```
-3. Start the development stack:
-
-    ```
-    docker-compose up -d
-    ```
-3. Exec into the `cli` container
-
-    ```
-    docker-compose exec cli /bin/bash
-    ```
-    
-4. **Generate the model documentation**
-
-    In the `cli` container:
-    ```
-    cd ./build/ci-cd
-    ./generate-model-documentation.sh -v
-    ```
-    
-    or combine the full path
-    ```
-    ./build/ci-cd/generate-model-documentation.sh -v
-    ```
-    
-5. **Preview the changes**
-
-
-    In another window, with Hugo installed:
-    ```
-    cd docs
-    hugo serve
-    ```
-    
-6. View the updated documentation
-
-    Visit http://localhost:1313/OSCAL/reference/. The "release" will depend on the branch you are in.
-
 # Software
 
 ## Schematron
