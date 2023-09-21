@@ -5,6 +5,7 @@
 ## Issue Status from Triage to Refinement to Completion
 
 ```mermaid
+
 flowchart TD
     NT[Needs Triage] -->|triage in weekly meeting| FAN[Further Analysis Needed]
     FAN --> AR{devs analyze 1-4 hours and decide to}
