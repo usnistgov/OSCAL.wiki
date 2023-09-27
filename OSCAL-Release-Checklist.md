@@ -50,6 +50,10 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
     - [ ] Someone in the [OSCAL Admin Team](https://github.com/orgs/usnistgov/teams/itl-oscal-admins) should follow post-release guidance for updating the `main` branch: https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md#releasing-a-patch-revision
     - [ ] (If applicable) Follow the documentation on [`OSCAL-Pages/CONTRIBUTING.md`](https://github.com/usnistgov/OSCAL-Pages/blob/main/CONTRIBUTING.md) to perform a release of OSCAL Pages.
     - [ ] (Always) Trigger OSCAL Reference automation to rebuild the model documentation.
+- [ ] Communicate release to the community.
+    - [ ] Coordinate with [the outreach director](https://github.com/usnistgov/OSCAL/wiki/Team-Roles-and-Tasks#outreach-director) to take the release notes and publish them to the OSCAL Lobby community channel [in Gitter](https://app.gitter.im/#/room/#usnistgov-OSCAL_Lobby:gitter.im).
+    - [ ] Coordinate with [the outreach director](https://github.com/usnistgov/OSCAL/wiki/Team-Roles-and-Tasks#outreach-director) to take the release notes and publish them to oscal-dev@list.nist.gov and oscal-updates@list.nist.gov.
+    - [ ] Update the news page with a PR to the [news page on the content site](https://github.com/usnistgov/OSCAL-Pages/blob/main/src/content/about/news/_index.md) and publish it. [usnistgov/OSCAL-Pages#52](https://github.com/usnistgov/OSCAL-Pages/pull/52) is a good example PR.
 
 ## What do I look for in a quality check (QC)?
 
