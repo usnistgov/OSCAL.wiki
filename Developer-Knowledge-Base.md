@@ -18,6 +18,53 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 
 # OSCAL Tips and Tricks
 
+## Synchronizing Your Fork with Upstream
+
+You do not have to a fork (in this context github.com/yourusername/OSCAL is a fork; github.com/usnistgov/OSCAL) and staff can create branches on the upstream repository. However, you may prefer to use your fork to prepare work before pushing to the upstream. If so, you may need to sync your `develop` and `main` branches from your fork with the upstream.
+
+To follow this process there are important assumptions you make.
+
+1. The [GitHub web interface has a sync branches feature for forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) in our projects. This approach uses merge commits on the branches in the fork, and not 1:1 match of the branches. This strategy can lead to messier history history and potential conflicts later, we do not recommend doing this.
+1. Your fork is the `origin` remote, and the upstream usnistgov/OSCAL repo is `upstream`.
+1. You do not make *any* changes you want to save your `develop` or `main` branch in any circumstance. Following this guidance, they will be blown away.
+
+To reset your fork's `develop` branch with the upstream `develop`, use the commands below.
+
+```sh
+$ git remote -v # If you results match below, you can skip the next few commands and skip to git fetch
+origin      git@github.com:yourusername/OSCAL.git (fetch)
+origin      git@github.com:yourusername/OSCAL.git (push)
+upstream git@github.com:usnistgov/OSCAL.git (fetch)
+upstream git@github.com:usnistgov/OSCAL.git (push)
+$ git remote remove origin
+$ git remote remove upstream # It may throw an error because it doesn't exist, this is to be safe.
+$ git remote add origin git@github.com:usnistgov/OSCAL.git
+$ git remote add upstream git@github.com:yourusername/OSCAL.git
+$ git fetch --all # This is important or the next commands will reflect older "current" commits on the remotes, correct or incorrect.
+$ git checkout develop
+$ git reset --hard upstream/develop
+$ git push origin develop -f
+```
+
+To reset your fork's `main` branch with the upstream `main`:
+
+
+```sh
+$ git remote -v # If you results match below, you can skip the next few commands and skip to git fetch
+origin      git@github.com:yourusername/OSCAL.git (fetch)
+origin      git@github.com:yourusername/OSCAL.git (push)
+upstream    git@github.com:usnistgov/OSCAL.git (fetch)
+upstream    git@github.com:usnistgov/OSCAL.git (push)
+$ git remote remove origin
+$ git remote remove upstream # It may throw an error because it doesn't exist, this is to be safe.
+$ git remote add origin git@github.com:usnistgov/OSCAL.git
+$ git remote add upstream git@github.com:yourusername/OSCAL.git
+$ git fetch --all # This is important or the next commands will reflect older "current" commits on the remotes, correct or incorrect.
+$ git checkout main
+$ git reset --hard upstream/main
+$ git push origin main -f
+```
+
 ## Pull Request Branch Management
 
 If you are asked to make a pull request for an issue, you need to create a branch based off your target branch. Before [you make a feature branch](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md) you likely need to make a rough sketch branch. The target may be the usnistgov/OSCAL `develop` branch, a `feature-` prefix branch, or `main` branch. You can approach this from 1 or 2 methods.
