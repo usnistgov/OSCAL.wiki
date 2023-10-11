@@ -81,16 +81,16 @@ $ git push me HEAD # push to your fork
 $ git submodule update --init --recursive
 $ cd build/metaschema/
 $ git fetch --all
-$ git remote -v # confirm origin is usnistgov/metaschema
-me      git@github.com:youruser/metaschema.git (fetch)
-me      git@github.com:youruser/metaschema.git (push)
-origin  git@github.com:usnistgov/metaschema.git (fetch)
-origin  git@github.com:usnistgov/metaschema.git (push)
+$ git remote -v # confirm origin is usnistgov/metaschema-xslt
+me      git@github.com:youruser/metaschema-xslt.git (fetch)
+me      git@github.com:youruser/metaschema-xslt.git (push)
+origin  git@github.com:usnistgov/metaschema-xslt.git (fetch)
+origin  git@github.com:usnistgov/metaschema-xslt.git (push)
 $ git checkout --track me/metaschema-fork-updated
 $ cd ..
-$ git submodule set-url build/metaschema git@github.com:youruser/metaschema.git
+$ git submodule set-url build/metaschema git@github.com:youruser/metaschema-xslt.git
 $ git add .gitmodules build/metaschema
-$ git commit -m "[WIP] Test metaschema sub-module change to test tooling to fix model issue."
+$ git commit -m "[WIP] Test metaschema-xslt sub-module change to test tooling to fix model issue."
 ```
 # Software
 
