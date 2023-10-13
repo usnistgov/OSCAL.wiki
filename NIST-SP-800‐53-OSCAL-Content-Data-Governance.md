@@ -1,6 +1,6 @@
 # Summary
 
-Per [ADR 8](https://github.com/usnistgov/OSCAL/pull/1947/files), this guidance exists so that NIST OSCAL Team developers can have clear expectations on how to review and prepare profiles, catalogs, and examples. As the primary data owner of the official representation of NIST SP 800-53A and SP 800-53B are staff in the [SERM Group](https://csrc.nist.gov/Groups/Computer-Security-Division/Security-Engineering-and-Risk-Management). Given below criteria, there are criteria where the SERM Group must be consulted before some releases.  
+Per [ADR 8](https://github.com/usnistgov/OSCAL/pull/1947/files), this guidance exists so that NIST OSCAL Team developers can have clear expectations on how to review and prepare profiles, catalogs, and examples. The primary data owner of the official representation of NIST SP 800-53A and SP 800-53B are staff in the [SERM Group](https://csrc.nist.gov/Groups/Computer-Security-Division/Security-Engineering-and-Risk-Management). Given below criteria, there are criteria where the SERM Group must be consulted before some releases.  
 
 # Change Criteria
 
