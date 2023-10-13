@@ -6,6 +6,7 @@
 - [Link Check Report Procedure](https://github.com/usnistgov/OSCAL/wiki/Link-Check-Report-Procedure)
 - [Dependency Pull Request Procedure](https://github.com/usnistgov/OSCAL/wiki/Dependency-Pull-Request-Procedure)
 - [Issue Triage and Backlog Refinement](https://github.com/usnistgov/OSCAL/wiki/Issue-Triage-and-Backlog-Refinement)
+- [NIST SP 800-53 OSCAL Content Data Governance](https://github.com/usnistgov/OSCAL/wiki/NIST-SP-800%E2%80%9053-OSCAL-Content-Data-Governance)
 
 # Developer Info
 
