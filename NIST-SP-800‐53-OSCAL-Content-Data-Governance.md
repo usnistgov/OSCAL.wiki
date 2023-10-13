@@ -8,6 +8,8 @@ If any OSCAL catalog, profile, or resolved catalogs should align with the textua
 
 Other than front-matter, OSCAL catalogs, profiles, and resolved catalogs may have "**upstream changes**" (to the official data in SP 800-53 and 800-53A documents relevant to OSCAL not in front matter) and OSCAL-specific "**transformation changes**."
 
+Such changes are diverging from the official content. Corrections where OSCAL content needs to be re-aligned with the official publication data is *not* an upstream change. Such a correction in [usnistgov/oscal-content#212](https://github.com/usnistgov/oscal-content/pull/212) is a transformation change.
+
 When an upstream change occurs, initiated by either SERM Group or the NIST OSCAL Team, the NIST OSCAL Team should brief a SERM Group staff member and confirm via written communication the changes are acceptable for a coordinated release. For the OSCAL Team, this would constitute a major or minor release. All transformation-changes reflect patch changes.
 
 # OSCAL Team Release Review
