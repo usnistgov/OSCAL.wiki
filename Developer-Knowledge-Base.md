@@ -16,6 +16,11 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 - [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230915_Recording_1920x1080.mp4?csf=1&web=1&e=iqE38r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 - [audio transcription](https://nistgov.sharepoint.com/:u:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230915.vtt?csf=1&web=1&e=FlYdgi)
 
+## 20230929 - GitHub Projects and Automated Board Management with GitHub Actions
+
+- [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230929_1930x1042.mp4?csf=1&web=1&e=aYq4wJ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [example repo used for testing](https://github.com/ImportantFederalAgencyTest/test-project-integration-repo/actions)
+
 ## 20231013 - XML Schema and JSON Schema versus Metaschema Constraint Processing Validations
 
 - [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231013_1920x1080.mp4?csf=1&web=1&e=3bwBvc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
