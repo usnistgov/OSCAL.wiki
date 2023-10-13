@@ -16,6 +16,12 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 - [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230915_Recording_1920x1080.mp4?csf=1&web=1&e=iqE38r&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 - [audio transcription](https://nistgov.sharepoint.com/:u:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20230915.vtt?csf=1&web=1&e=FlYdgi)
 
+## 20231013 - XML Schema and JSON Schema versus Metaschema Constraint Processing Validations
+
+- [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231013_1920x1080.mp4?csf=1&web=1&e=3bwBvc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [audio transcription](https://nistgov.sharepoint.com/:u:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231013.transcript.vtt?csf=1&web=1&e=JEqe00)
+- [example Metaschema modules, XML schemas, and instances](https://gist.github.com/aj-stein-nist/6b5216976aac9cb150fd1f2f4a5a2abc) from this session
+
 # OSCAL Tips and Tricks
 
 ## Synchronizing Your Fork with Upstream
