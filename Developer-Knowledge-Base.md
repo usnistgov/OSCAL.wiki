@@ -49,10 +49,14 @@ upstream git@github.com:usnistgov/OSCAL.git (fetch)
 upstream git@github.com:usnistgov/OSCAL.git (push)
 $ git remote remove origin
 $ git remote remove upstream # It may throw an error because it doesn't exist, this is to be safe.
-$ git remote add origin git@github.com:usnistgov/OSCAL.git
-$ git remote add upstream git@github.com:yourusername/OSCAL.git
+$ git remote add upstream git@github.com:usnistgov/OSCAL.git
+$ git remote add origin git@github.com:yourusername/OSCAL.git
 $ git fetch --all # This is important or the next commands will reflect older "current" commits on the remotes, correct or incorrect.
-$ git checkout develop
+$ git checkout --track origin/develop # first time
+$ # Did you see the following error?
+$ # 'fatal: A branch named 'develop' already exists.'
+$ # If yes, you will do the command below after the first time.
+$ git checkout develop # after first time
 $ git reset --hard upstream/develop
 $ git push origin develop -f
 ```
@@ -68,10 +72,14 @@ upstream    git@github.com:usnistgov/OSCAL.git (fetch)
 upstream    git@github.com:usnistgov/OSCAL.git (push)
 $ git remote remove origin
 $ git remote remove upstream # It may throw an error because it doesn't exist, this is to be safe.
-$ git remote add origin git@github.com:usnistgov/OSCAL.git
-$ git remote add upstream git@github.com:yourusername/OSCAL.git
+$ git remote add upstream git@github.com:usnistgov/OSCAL.git
+$ git remote add origin git@github.com:yourusername/OSCAL.git
 $ git fetch --all # This is important or the next commands will reflect older "current" commits on the remotes, correct or incorrect.
-$ git checkout main
+$ git checkout --track origin/main # first time
+$ # Did you see the following error?
+$ # 'fatal: A branch named 'develop' already exists.'
+$ # If yes, you will do the command below after the first time.
+$ git checkout main  # after first time
 $ git reset --hard upstream/main
 $ git push origin main -f
 ```
