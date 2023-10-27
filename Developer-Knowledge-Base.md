@@ -27,6 +27,12 @@ This page is a collection of assorted tasks and topics developers from the NIST 
 - [audio transcription](https://nistgov.sharepoint.com/:u:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231013.transcript.vtt?csf=1&web=1&e=JEqe00)
 - [example Metaschema modules, XML schemas, and instances](https://gist.github.com/aj-stein-nist/6b5216976aac9cb150fd1f2f4a5a2abc) from this session
 
+## 20231027 - XProc 1.0 and Orchestrating XSLT and XML-Based Processing
+
+- [recording](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231027_as_1920x1080.mp4?csf=1&web=1&e=20RzzO&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [audio transcription](https://nistgov.sharepoint.com/:v:/r/sites/oscal-multimedia/Shared%20Documents/lunch-learn-20231027_Recording.mp4?csf=1&web=1&e=EeqpR5&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [Wendell's tutorial code in GitHub](https://github.com/aj-stein-nist/xproc1-tutorial/)
+
 # OSCAL Tips and Tricks
 
 ## Synchronizing Your Fork with Upstream
