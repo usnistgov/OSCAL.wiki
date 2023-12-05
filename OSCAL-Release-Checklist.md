@@ -15,7 +15,7 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
         $ git checkout release-X.Y
         ```
 
-    - [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
+    - [ ] Before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
     - [ ] Build the artifacts to a temporary directory:
 
         ```sh
