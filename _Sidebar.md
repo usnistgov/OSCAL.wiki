@@ -8,7 +8,23 @@
 - [Issue Triage and Backlog Refinement](https://github.com/usnistgov/OSCAL/wiki/Issue-Triage-and-Backlog-Refinement)
 - [NIST SP 800-53 OSCAL Content Data Governance](https://github.com/usnistgov/OSCAL/wiki/NIST-SP-800%E2%80%9053-OSCAL-Content-Data-Governance)
 
-# Developer Info
+# Developer Knowledge Base
+
+- [Developer Knowledge Base (DKB)](https://github.com/usnistgov/OSCAL/wiki/Developer-Knowledge-Base)
+   - [NIST Team: Lunch and Learn](https://github.com/usnistgov/OSCAL/wiki/NIST-Team:-Lunch-and-Learn-Archive)
+   - [OSCAL Tips and Tricks](https://github.com/usnistgov/OSCAL/wiki/OSCAL-Tips-and-Tricks)
+   - Software we use: 
+       - [Schematron](https://github.com/usnistgov/OSCAL/wiki/Software-we-use:-Schematron)
+       - [Docker](https://github.com/usnistgov/OSCAL/wiki/Software-we-use:-Docker)
+       - [Oxygen XML Editor](https://github.com/usnistgov/OSCAL/wiki/Software-we-use:-Oxygen-XML-Editor)
+       - [VS Code](https://github.com/usnistgov/OSCAL/wiki/Software-we-use:-VS-Code)
+   - Code:
+       - [Java-based Tooling](https://github.com/usnistgov/OSCAL/wiki/Code:-Java%E2%80%90based-Tooling)
+       - [XPath](https://github.com/usnistgov/OSCAL/wiki/Code:-XPath)
+   - Troubleshooting:
+       - [GitHub Actions](https://github.com/usnistgov/OSCAL/wiki/Troubleshooting:-GitHub-Actions)
+
+
+# Team Members' Responsibilities
 
 - [Team Roles and Tasks](https://github.com/usnistgov/OSCAL/wiki/Team-Roles-and-Tasks)
-- [Developer Knowledge Base (DKB)](https://github.com/usnistgov/OSCAL/wiki/Developer-Knowledge-Base)
