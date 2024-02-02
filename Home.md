@@ -8,7 +8,7 @@ Several categories of information are available here. The knowledge base grows a
 - [OSCAL Release Checklist](https://github.com/usnistgov/OSCAL/wiki/OSCAL-Release-Checklist)
 - [Public Events Calendar Management](https://github.com/usnistgov/OSCAL/wiki/Public-Events-Calendar-Management)
 - [Link Check Report Procedure](https://github.com/usnistgov/OSCAL/wiki/Link-Check-Report-Procedure)
-- [Dependency Pull Request (dependably) Procedure](https://github.com/usnistgov/OSCAL/wiki/Dependency-Pull-Request-Procedure)
+- [Dependency Pull Request (dependabot) Procedure](https://github.com/usnistgov/OSCAL/wiki/Dependency-Pull-Request-Procedure)
 - [Issue Triage and Backlog Refinement](https://github.com/usnistgov/OSCAL/wiki/Issue-Triage-and-Backlog-Refinement)
 - [NIST SP 800-53 OSCAL Content Data Governance](https://github.com/usnistgov/OSCAL/wiki/NIST-SP-800%E2%80%9053-OSCAL-Content-Data-Governance)
 
