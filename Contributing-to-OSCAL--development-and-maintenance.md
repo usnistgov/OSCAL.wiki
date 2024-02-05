@@ -49,11 +49,12 @@ For more information on how to do this, please refer to [our contribution guide]
 A *release branch* is used to stage code in preparation of a new release. Refinements to code can be made in a release branch in preparation for a new release.
 
 Release branches represent production-ready code that is near-ready for release.
+
 **VERY IMPORTANT:**
-- Branched off of `develop`.
-- Must be merged back into `develop` as releases are made.
-- Must be merged back into `main` to reflect the latest release
-- Release branches will be named `release-MAJOR.MINOR`, e.g. release 1.0, release 1.1, release 2.0
+- Name a release branches `release-MAJOR.MINOR`, e.g. release 1.0, release 1.1, release 2.0
+- Branch release branch off of `develop`.
+- Merge  the release branch back into `develop` as releases are made.
+- Merge the release branch back into `main` to reflect the latest release
 
 ### Creating a Release Branch
 
@@ -85,7 +86,7 @@ Once a patch release is ready, the release can be made using the following Git c
 
 ```
 git checkout main
-git merge --no-ff release-1.2
+git merge --no-ff release-1.2.1
 git tag -a 1.2.1
 git push --follow-tags
 ```
@@ -99,7 +100,8 @@ Feature branches represent major development topics.
 - Merged back into `develop` when the feature work is completed.
 - Feature branches will be named `feature-*`, where the `*` is a brief dash-separated label describing the feature.
 
-If multiple committers are working on a feature, then each committer must work in a personal branch and submit a PR to the feature branch when their work is complete.
+**VERY IMPORTANT**:
+- If multiple committers are working on a feature, then each committer must work in a personal branch and submit a PR to the feature branch when their work is complete.
 
 ### Creating a Feature Branch
 
