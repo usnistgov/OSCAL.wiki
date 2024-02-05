@@ -2,6 +2,7 @@
 
 # Standard Operating Procedures
 
+- [Contributing to OSCAL Development](https://github.com/usnistgov/OSCAL/wiki/Contributing-to-OSCAL--development-and-maintenance)
 - [Issue Completeness Review](https://github.com/usnistgov/OSCAL/wiki/Issue-Review)
 - [OSCAL Release Checklist](https://github.com/usnistgov/OSCAL/wiki/OSCAL-Release-Checklist)
 - [Public Events Calendar Management](https://github.com/usnistgov/OSCAL/wiki/Public-Events-Calendar-Management)
