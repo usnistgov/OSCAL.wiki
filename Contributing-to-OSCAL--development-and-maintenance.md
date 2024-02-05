@@ -2,10 +2,10 @@
 
 ## OSCAL Main Repositories
 
-- [Core OSCAL repository]() - where OSCAL metaschema definition files and schemas in XML, JSON and YAML are maintained
-- [OSCAL content repository]() - where OSCAL examples and NIST SP 800-53 catalog and profiles are maintained
-- [OSCAL pages repository]() - where the majority of the [OSCAL website](https://www.nist.gov/OSCAL) is maintain
-- [OSCAL reference repository]() - where the OSCAL references are dinamyccally generated from the metaschema definition files
+- [Core OSCAL repository](https://github.com/usnistgov/OSCAL) - where OSCAL metaschema definition files and schemas in XML, JSON and YAML are maintained
+- [OSCAL content repository](https://github.com/usnistgov/oscal-content) - where OSCAL examples and NIST SP 800-53 catalog and profiles are maintained
+- [OSCAL pages repository](https://github.com/usnistgov/OSCAL-Pages) - where the majority of the [OSCAL website](https://www.nist.gov/OSCAL) is maintain
+- [OSCAL reference repository](https://github.com/usnistgov/OSCAL-Reference) - where the OSCAL references are dinamyccally generated from the metaschema definition files
 
 NIST team maintains other repositories related more or less to the OSCAL. A complete list can be found at https://github.com/usnistgov
 
