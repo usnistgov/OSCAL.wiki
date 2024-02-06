@@ -10,10 +10,12 @@
 - [Dependency Pull Request Procedure](https://github.com/usnistgov/OSCAL/wiki/Dependency-Pull-Request-Procedure)
 - [Issue Triage and Backlog Refinement](https://github.com/usnistgov/OSCAL/wiki/Issue-Triage-and-Backlog-Refinement)
 - [NIST SP 800-53 OSCAL Content Data Governance](https://github.com/usnistgov/OSCAL/wiki/NIST-SP-800%E2%80%9053-OSCAL-Content-Data-Governance)
+- [Workflow for Prototyping a New OSCAL Model](https://github.com/usnistgov/OSCAL/wiki/Workflow-for-Prototyping-a-New-OSCAL-Model)
 
 # Developer Knowledge Base
 
 - [Developer Knowledge Base (DKB)](https://github.com/usnistgov/OSCAL/wiki/Developer-Knowledge-Base)
+- [Discussion board (private repo)](https://github.com/usnistgov/oscal-team/discussions)
 
 # Team Members' Responsibilities
 
