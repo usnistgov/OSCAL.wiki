@@ -12,7 +12,7 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
     - [ ] Check out the current release tag:
 
         ```sh
-        git checkout release-X.Y.    # This NEW release-X.Y branch should be created from the Latest release branch
+        git checkout release-X.Y.    # This LATEST Major.miner release-X.Y branch should be created from the Latest release branch
         ```
 
     - [ ] Before you proceed, make sure your submodules are current with 
