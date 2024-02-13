@@ -36,7 +36,7 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
 
     - [ ] Before you proceed, make sure your submodules are current with 
         ```sh
-        $ git submodule update --init --recursive`!
+        $ git submodule update --init --recursive`
         ```
     - [ ] Build the artifacts to a temporary directory
 
