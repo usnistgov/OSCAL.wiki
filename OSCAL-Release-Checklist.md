@@ -12,38 +12,38 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
     - [ ] Check out the current release tag:
 
         ```sh
-        $ git checkout release-X.Y.    # This NEW release-X.Y branch should be created from the Latest release branch
+        git checkout release-X.Y.    # This NEW release-X.Y branch should be created from the Latest release branch
         ```
 
     - [ ] Before you proceed, make sure your submodules are current with 
         ```sh
-        $ git submodule update --init --recursive`
+        git submodule update --init --recursive
         ```
     - [ ] Build the artifacts to a temporary directory:
 
         ```sh
-        $ cd build # Make your way to the OSCAL build/ dir
-        $ make clean GENERATED_DIR=generated_LATEST_release # Ensure all old release artifacts have been deleted
-        $ make all GENERATED_DIR=generated_LATEST_release   # Generate all artifacts to an ignored directory
+        cd build # Make your way to the OSCAL build/ dir
+        make clean GENERATED_DIR=generated_LATEST_release # Ensure all old release artifacts have been deleted
+        make all GENERATED_DIR=generated_LATEST_release   # Generate all artifacts to an ignored directory
         ```
 
 - [ ] Build the artifacts for the upcoming release and compare to the previous release:
     - [ ] Check out `develop`
 
         ```sh
-        $ git checkout develop
+        git checkout develop
         ```
 
     - [ ] Before you proceed, make sure your submodules are current with 
         ```sh
-        $ git submodule update --init --recursive`
+        git submodule update --init --recursive
         ```
     - [ ] Build the artifacts to a temporary directory
 
         ```sh
-        $ cd build # Make your way to the OSCAL build/ dir
-        $ make clean GENERATED_DIR=generated_NEW_release # Ensure any release artifacts have been deleted
-        $ make all GENERATED_DIR=generated_NEW_release   # Generate all artifacts to an ignored directory
+        cd build # Make your way to the OSCAL build/ dir
+        make clean GENERATED_DIR=generated_NEW_release # Ensure any release artifacts have been deleted
+        make all GENERATED_DIR=generated_NEW_release   # Generate all artifacts to an ignored directory
         ```
     - [ ] Diff the artifacts in `generated_LATEST_release` and `generated_NEW_release`
 
