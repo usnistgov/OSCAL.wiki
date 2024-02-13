@@ -12,16 +12,19 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
     - [ ] Check out the current release tag:
 
         ```sh
-        $ git checkout release-X.Y
+        $ git checkout release-X.Y.    # This NEW release-X.Y branch should be created from the Latest release branch
         ```
 
-    - [ ] Before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
+    - [ ] Before you proceed, make sure your submodules are current with 
+        ```sh
+        $ git submodule update --init --recursive`!
+        ```
     - [ ] Build the artifacts to a temporary directory:
 
         ```sh
         $ cd build # Make your way to the OSCAL build/ dir
-        $ make clean GENERATED_DIR=generated_old_release # Ensure all old release artifacts have been deleted
-        $ make all GENERATED_DIR=generated_old_release   # Generate all artifacts to an ignored directory
+        $ make clean GENERATED_DIR=generated_LATEST_release # Ensure all old release artifacts have been deleted
+        $ make all GENERATED_DIR=generated_LATEST_release   # Generate all artifacts to an ignored directory
         ```
 
 - [ ] Build the artifacts for the upcoming release and compare to the previous release:
@@ -31,15 +34,19 @@ You will apply one or more PRs targeting the `release-X.Y` branch so that you ca
         $ git checkout develop
         ```
 
-    - [ ] Make sure before you proceed, make sure your submodules are current with `git submodule update --init --recursive`!
+    - [ ] Before you proceed, make sure your submodules are current with 
+        ```sh
+        $ git submodule update --init --recursive`!
+        ```
     - [ ] Build the artifacts to a temporary directory
 
         ```sh
         $ cd build # Make your way to the OSCAL build/ dir
-        $ make clean GENERATED_DIR=generated_new_release # Ensure all old release artifacts have been deleted
-        $ make all GENERATED_DIR=generated_new_release   # Generate all artifacts to an ignored directory
+        $ make clean GENERATED_DIR=generated_NEW_release # Ensure any release artifacts have been deleted
+        $ make all GENERATED_DIR=generated_NEW_release   # Generate all artifacts to an ignored directory
         ```
-    - [ ] Diff the artifacts in `generated_old_release` and `generated_new_release`
+    - [ ] Diff the artifacts in `generated_LATEST_release` and `generated_NEW_release`
+
         * The [Compare Folders Extension for VSCode](https://marketplace.visualstudio.com/items?itemName=moshfeu.compare-folders) can be used to compare the contents of two directories.
         * The `diff` tool (part of [GNU DiffUtils](https://www.gnu.org/software/diffutils/)) can compare the directories as well as individual files. [Consult the documentation for details](https://www.gnu.org/software/diffutils/manual/diffutils.html).
 
