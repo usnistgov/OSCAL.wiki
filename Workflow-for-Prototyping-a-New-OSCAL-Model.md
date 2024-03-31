@@ -12,7 +12,7 @@
 
 ## Building samples/examples
 
-- Build examples in ocsal-content using a feature branch.
+- Build examples in oscal-content using a feature branch.
 
 For example, on shared responsibility:
 - Model: https://github.com/usnistgov/OSCAL/tree/prototype-shared-responsibility-model
