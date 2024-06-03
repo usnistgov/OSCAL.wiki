@@ -13,5 +13,6 @@ The following topics are currently available:
    - Code:
        - [Java-based Tooling](https://github.com/usnistgov/OSCAL/wiki/Code:-Java%E2%80%90based-Tooling)
        - [XPath](https://github.com/usnistgov/OSCAL/wiki/Code:-XPath)
+       - [Hugo](https://github.com/gohugoio/hugo/releases) - See [these instructions](https://datacenterjourney.com/2021/install-specific-version-hugo-macos/) for the installation of a particular version.
    - Troubleshooting:
        - [GitHub Actions](https://github.com/usnistgov/OSCAL/wiki/Troubleshooting:-GitHub-Actions)
