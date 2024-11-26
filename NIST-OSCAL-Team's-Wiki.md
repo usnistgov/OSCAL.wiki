@@ -1,4 +1,4 @@
-Welcome to the NIST OSCAL Team's Wiki!
+## Welcome!
 
 OSCAL Team Member - Also use the private repo: https://github.com/usnistgov/oscal-team/discussions for internal discussions and release planning.
 
