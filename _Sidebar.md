@@ -5,7 +5,7 @@
 - [Contributing to OSCAL Development](https://github.com/usnistgov/OSCAL/wiki/Contributing-to-OSCAL--development-and-maintenance)
 - [Issue Completeness Review](https://github.com/usnistgov/OSCAL/wiki/Issue-Review)
 - [Dependabot Pull Request Review Procedure](https://github.com/usnistgov/OSCAL/wiki/Dependabot-Dependency-Pull-Request-Procedure)
-- [Contributing to Pull Request Reviews](https://github.com/usnistgov/OSCAL/wiki/Contributing-to-Pull-Request_Reviews)
+- [Contributing to Pull Request Reviews](https://github.com/usnistgov/OSCAL/wiki/Contributing-to-Pull-Request-Reviews)
 - [OSCAL Patch (Hot Fix) Release Checklist](https://github.com/usnistgov/OSCAL/wiki/OSCAL-Patch-(Hot-Fix)-Release-Checklist)
 - [OSCAL Release Branching](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md#release-branches)
 - [Public Events Calendar Management](https://github.com/usnistgov/OSCAL/wiki/Public-Events-Calendar-Management)
