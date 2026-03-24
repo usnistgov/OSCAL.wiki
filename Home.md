@@ -8,6 +8,7 @@ Several categories of information are available here. The knowledge base grows a
 
 - [Contributing to OSCAL Development and Maintenance](https://github.com/usnistgov/OSCAL/wiki/Contributing-to-OSCAL--development-and-maintenance)
 - [Issue Completeness Review](https://github.com/usnistgov/OSCAL/wiki/Issue-Review)
+- [Dependabot Pull Request Review](https://github/usnistgov/OSCAL/wiki/Dependabot-‐-Dependency-Pull-Request-Procedure)
 - [OSCAL Patch (Hot Fix) Release Checklist](https://github.com/usnistgov/OSCAL/wiki/OSCAL-Patch-(Hot-Fix)-Release-Checklist)
 - [OSCAL Release Branching](https://github.com/usnistgov/OSCAL/blob/main/versioning-and-branching.md#release-branches)
 - [Public Events Calendar Management](https://github.com/usnistgov/OSCAL/wiki/Public-Events-Calendar-Management)
