@@ -38,16 +38,18 @@ All individual work will be done in branches in a personal fork of this reposito
 
 Personal branches should be named using the convention <issue #>-brief-dashed-name.
 
-Once work is complete on a personal branch, the branch should be interactively rebased to tidy any commits. Then a PR should be opened against the target `feature-*` of `feat:*` branch or the `develop` branch if the changes are to be included in the next release. 
+Once work is complete on a personal branch, the branch should be interactively rebased to tidy any commits. Then a PR should be opened against the target `feature-*` of `feat-*` branch or the `develop` branch if the changes are to be included in the next release. 
 
 Contributors are encouraged to use the following GitHub established naming conventions for the branches, so they become easily searchable 
 Branch name prefix | Meaning | Is user impacted by the proposed changes? |
 -- | -- | --
-Feat | A new feature or functionality. | Yes (new features, capabilities)
-Fix | A bug fix. | Yes ( provides code stability)
-Docs | Documentation changes only. | No (only specification is updated)
-Chore | Maintenance/Tooling/Dependencies. | Possibly (in general is for internal use. If the automatically generated schemas or artifacts are impacted, the "feat" should be used to identify it)
-Refactor | Changing code structure without changing behavior. | No (cleaner code)
+feat-* | A new feature or functionality. | Yes (new features, capabilities)
+fix-* | A bug fix. | Yes ( provides code stability)
+docs-* | Documentation changes only. | No (only specification is updated)
+chore-* | Maintenance/Tooling/Dependencies. | Possibly (in general is for internal use. If the automatically generated schemas or artifacts are impacted, the "feat" should be used to identify it)
+refactor-* | Changing code structure without changing behavior. | No (cleaner code)
+release-* | A new major or minor release. Not for patches | Yes (new versions are available)
+hotfix-* | A hot fix is being prepared and needs more discussion or testing before merging into develop branch and being released as a patch. | Yes (prep of a new patch release)
 
 For more information on how to do this, please refer to [our contribution guide](https://github.com/usnistgov/OSCAL/blob/89aa8114a66309342725369f2dc5c586090a7c7b/CONTRIBUTING.md#contributing-to-the-repository).
 
